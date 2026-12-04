@@ -1,5 +1,5 @@
 {
- "attempted": "2026-12-04T01:59:25Z",
+ "attempted": "2026-12-04T13:47:22Z",
  "cities": [
   "Hyderabad",
   "Bengaluru",
@@ -16,8 +16,8 @@
   "companies": 48,
   "adzuna": false
  },
- "updated": "2026-12-04T01:59:25Z",
- "added": 1,
+ "updated": "2026-12-04T13:47:22Z",
+ "added": 0,
  "jobs": [
 {"id":"smartrecruiters:BoschGroup:744000164960269","title":"AI Data Engineer - BPM products (Celonis, Signavio, Soroco)","company":"Bosch","location":"bengaluru, India","city":"Bengaluru","remote":false,"senior":false,"years":null,"posted":"2026-12-03T06:52:32Z","url":"https://jobs.smartrecruiters.com/BoschGroup/744000164960269","snippet":"","source":"company","feed":"smartrecruiters:BoschGroup","first_seen":"2026-12-04T01:59:25Z"},
 {"id":"smartrecruiters:Experian:744000164776076","title":"Senior Big Data Engineer","company":"Experian","location":"Hyderabad, India","city":"Hyderabad","remote":false,"senior":true,"years":null,"posted":"2026-12-02T11:36:43Z","url":"https://jobs.smartrecruiters.com/Experian/744000164776076","snippet":"","source":"company","feed":"smartrecruiters:Experian","first_seen":"2026-12-02T22:43:37Z"},
@@ -28,7 +28,7 @@
 {"id":"smartrecruiters:BoschGroup:744000162671589","title":"Senior AI & Data Engineer","company":"Bosch","location":"bangalore, India","city":"Bengaluru","remote":false,"senior":true,"years":null,"posted":"2026-11-20T08:06:32Z","url":"https://jobs.smartrecruiters.com/BoschGroup/744000162671589","snippet":"","source":"company","feed":"smartrecruiters:BoschGroup","first_seen":"2026-11-22T07:57:04Z"},
 {"id":"smartrecruiters:BoschGroup:744000162446433","title":"Data Engineering & Agentic AI","company":"Bosch","location":"bangalore, India","city":"Bengaluru","remote":false,"senior":false,"years":null,"posted":"2026-11-19T07:02:11Z","url":"https://jobs.smartrecruiters.com/BoschGroup/744000162446433","snippet":"","source":"company","feed":"smartrecruiters:BoschGroup","first_seen":"2026-11-22T07:57:04Z"},
 {"id":"greenhouse:sumologic:8353318","title":"Senior Data Engineer","company":"Sumo Logic","location":"Noida, Uttar Pradesh, India","city":"Noida","remote":false,"senior":true,"years":null,"posted":"2026-11-12T06:46:08Z","url":"https://job-boards.greenhouse.io/sumologic/jobs/8353318","snippet":"","source":"company","feed":"greenhouse:sumologic","first_seen":"2026-11-22T07:57:04Z"},
-{"id":"ashby:sarvam:98a3eeee-68b8-4555-bdc6-3dd683980343","title":"Senior Software Engineer - Data Infrastructure","company":"Sarvam AI","location":"Bengaluru, India","city":"Bengaluru","remote":false,"senior":true,"years":2,"posted":"2026-11-11T11:31:01Z","url":"https://jobs.ashbyhq.com/sarvam/98a3eeee-68b8-4555-bdc6-3dd683980343","snippet":"THE ROLE Sarvam's products produce events, model traces, evals and billing data, and need to read that data back. The Data Platform team builds and runs the central data infrastructure every product uses: ingestion, streaming, the analytical warehouse, transformations, access…","source":"company","feed":"ashby:sarvam","first_seen":"2026-11-22T07:57:04Z"},
+{"id":"ashby:sarvam:98a3eeee-68b8-4555-bdc6-3dd683980343","title":"Software Development Engineer 3 - Data Infrastructure","company":"Sarvam AI","location":"Bengaluru, India","city":"Bengaluru","remote":false,"senior":false,"years":2,"posted":"2026-11-11T11:31:01Z","url":"https://jobs.ashbyhq.com/sarvam/98a3eeee-68b8-4555-bdc6-3dd683980343","snippet":"THE ROLE Sarvam's products produce events, model traces, evals and billing data, and need to read that data back. The Data Platform team builds and runs the central data infrastructure every product uses: ingestion, streaming, the analytical warehouse, transformations, access…","source":"company","feed":"ashby:sarvam","first_seen":"2026-11-22T07:57:04Z"},
 {"id":"smartrecruiters:BoschGroup:744000160873298","title":"Sr.Data Engineer","company":"Bosch","location":"bengaluru, India","city":"Bengaluru","remote":false,"senior":true,"years":null,"posted":"2026-11-10T13:17:43Z","url":"https://jobs.smartrecruiters.com/BoschGroup/744000160873298","snippet":"","source":"company","feed":"smartrecruiters:BoschGroup","first_seen":"2026-11-22T07:57:04Z"},
 {"id":"lever:cred:913a6616-78c9-4ca3-8c92-67ddea8a80df","title":"fraud analytics engineer","company":"CRED","location":"bengaluru","city":"Bengaluru","remote":false,"senior":false,"years":null,"posted":"2026-11-05T08:36:05Z","url":"https://jobs.lever.co/cred/913a6616-78c9-4ca3-8c92-67ddea8a80df","snippet":"what is CRED? CRED is an exclusive community for India’s most trustworthy and creditworthy individuals, where the members are rewarded for good financial behavior. CRED was born out of a need to bring back the focus on a long lost virtue, one of trust, the idea being to create a…","source":"company","feed":"lever:cred","first_seen":"2026-11-23T21:21:53Z"},
 {"id":"greenhouse:zscaler:5267221007","title":"Sr. Software Development Engineer - Java/ Agentic AI/ Big Data","company":"Zscaler","location":"Bangalore, IND","city":"Bengaluru","remote":false,"senior":true,"years":null,"posted":"2026-11-04T03:42:58Z","url":"https://job-boards.greenhouse.io/zscaler/jobs/5267221007","snippet":"","source":"company","feed":"greenhouse:zscaler","first_seen":"2026-11-22T07:57:04Z"},
