@@ -1,5 +1,5 @@
 {
- "attempted": "2026-12-04T22:29:43Z",
+ "attempted": "2026-12-05T09:01:39Z",
  "cities": [
   "Hyderabad",
   "Bengaluru",
@@ -16,8 +16,8 @@
   "companies": 48,
   "adzuna": false
  },
- "updated": "2026-12-04T22:29:43Z",
- "added": 0,
+ "updated": "2026-12-05T09:01:39Z",
+ "added": 1,
  "jobs": [
 {"id":"smartrecruiters:BoschGroup:744000164960269","title":"AI Data Engineer - BPM products (Celonis, Signavio, Soroco)","company":"Bosch","location":"bengaluru, India","city":"Bengaluru","remote":false,"senior":false,"years":null,"posted":"2026-12-03T06:52:32Z","url":"https://jobs.smartrecruiters.com/BoschGroup/744000164960269","snippet":"","source":"company","feed":"smartrecruiters:BoschGroup","first_seen":"2026-12-04T01:59:25Z"},
 {"id":"smartrecruiters:Experian:744000164776076","title":"Senior Big Data Engineer","company":"Experian","location":"Hyderabad, India","city":"Hyderabad","remote":false,"senior":true,"years":null,"posted":"2026-12-02T11:36:43Z","url":"https://jobs.smartrecruiters.com/Experian/744000164776076","snippet":"","source":"company","feed":"smartrecruiters:Experian","first_seen":"2026-12-02T22:43:37Z"},
@@ -41,8 +41,8 @@
 {"id":"greenhouse:stripe:8209970","title":"Software Engineer, Stripe Data Pipeline","company":"Stripe","location":"Bangalore","city":"Bengaluru","remote":false,"senior":false,"years":null,"posted":"2026-09-21T11:18:26Z","url":"https://stripe.com/jobs/search?gh_jid=8209970","snippet":"","source":"company","feed":"greenhouse:stripe","first_seen":"2026-11-22T07:57:04Z"},
 {"id":"greenhouse:sigmoid:8816197002","title":"DataOps Architect/Lead","company":"Sigmoid","location":"Bengaluru, Karnataka, India","city":"Bengaluru","remote":false,"senior":true,"years":null,"posted":"2026-09-17T11:07:05Z","url":"https://job-boards.greenhouse.io/sigmoid/jobs/8816197002","snippet":"","source":"company","feed":"greenhouse:sigmoid","first_seen":"2026-11-22T07:57:04Z"},
 {"id":"greenhouse:celonis:7886054003","title":"Staff Data Engineer","company":"Celonis","location":"Bangalore, India","city":"Bengaluru","remote":false,"senior":true,"years":null,"posted":"2026-08-31T09:49:04Z","url":"https://job-boards.greenhouse.io/celonis/jobs/7886054003?gh_jid=7886054003","snippet":"","source":"company","feed":"greenhouse:celonis","first_seen":"2026-11-22T07:57:04Z"},
+{"id":"lever:paytm:bc432411-71ae-499e-a1c1-2f96c33c93c5","title":"Senior Data Engineer","company":"Paytm","location":"Noida, Uttar Pradesh","city":"Noida","remote":false,"senior":true,"years":4,"posted":"2026-08-26T06:43:09Z","url":"https://jobs.lever.co/paytm/bc432411-71ae-499e-a1c1-2f96c33c93c5","snippet":"About Us: Paytm is India's leading mobile payments and financial services distribution company. Pioneer of the mobile QR payments revolution in India, Paytm builds technologies that help small businesses with payments and commerce. Paytm’s mission is to serve half a billion…","source":"company","feed":"lever:paytm","first_seen":"2026-12-05T09:01:39Z"},
 {"id":"lever:fampay:01750a61-a53b-433f-8d8c-bfb5a18417f8","title":"Data Engineer (SDE 2)","company":"FamPay","location":"Bengaluru","city":"Bengaluru","remote":false,"senior":false,"years":3,"posted":"2026-08-21T06:36:41Z","url":"https://jobs.lever.co/fampay/01750a61-a53b-433f-8d8c-bfb5a18417f8","snippet":"About Fam (previously FamPay) Fam is India’s first payments app for everyone above 11. FamApp helps make online and offline payments through UPI and FamCard. We are on a mission to raise a new, financially aware generation, and drive 250 million+ young users in India to…","source":"company","feed":"lever:fampay","first_seen":"2026-11-22T07:57:04Z"},
-{"id":"greenhouse:sigmoid:8642437002","title":"Technical Lead – Databricks Champion","company":"Sigmoid","location":"Bengaluru, Karnataka, India","city":"Bengaluru","remote":false,"senior":true,"years":null,"posted":"2026-07-28T11:13:09Z","url":"https://job-boards.greenhouse.io/sigmoid/jobs/8642437002","snippet":"","source":"company","feed":"greenhouse:sigmoid","first_seen":"2026-11-22T07:57:04Z"},
-{"id":"greenhouse:hackerrank:7959595","title":"Lead Data Engineer","company":"HackerRank","location":"Hybrid in Bangalore, India","city":"Bengaluru","remote":false,"senior":true,"years":null,"posted":"2026-06-08T07:40:53Z","url":"https://job-boards.greenhouse.io/hackerrank/jobs/7959595","snippet":"","source":"company","feed":"greenhouse:hackerrank","first_seen":"2026-11-22T07:57:04Z"}
+{"id":"greenhouse:sigmoid:8642437002","title":"Technical Lead – Databricks Champion","company":"Sigmoid","location":"Bengaluru, Karnataka, India","city":"Bengaluru","remote":false,"senior":true,"years":null,"posted":"2026-07-28T11:13:09Z","url":"https://job-boards.greenhouse.io/sigmoid/jobs/8642437002","snippet":"","source":"company","feed":"greenhouse:sigmoid","first_seen":"2026-11-22T07:57:04Z"}
  ]
 }
