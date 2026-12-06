@@ -1,5 +1,5 @@
 {
- "attempted": "2026-12-06T08:51:23Z",
+ "attempted": "2026-12-06T17:52:14Z",
  "cities": [
   "Hyderabad",
   "Bengaluru",
@@ -16,7 +16,7 @@
   "companies": 48,
   "adzuna": false
  },
- "updated": "2026-12-06T08:51:23Z",
+ "updated": "2026-12-06T17:52:14Z",
  "added": 0,
  "jobs": [
 {"id":"smartrecruiters:BoschGroup:744000164960269","title":"AI Data Engineer - BPM products (Celonis, Signavio, Soroco)","company":"Bosch","location":"bengaluru, India","city":"Bengaluru","remote":false,"senior":false,"years":null,"posted":"2026-12-03T06:52:32Z","url":"https://jobs.smartrecruiters.com/BoschGroup/744000164960269","snippet":"","source":"company","feed":"smartrecruiters:BoschGroup","first_seen":"2026-12-04T01:59:25Z"},
