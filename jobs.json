@@ -1,5 +1,5 @@
 {
- "attempted": "2026-12-06T17:52:14Z",
+ "attempted": "2026-12-07T09:49:12Z",
  "cities": [
   "Hyderabad",
   "Bengaluru",
@@ -16,9 +16,10 @@
   "companies": 48,
   "adzuna": false
  },
- "updated": "2026-12-06T17:52:14Z",
- "added": 0,
+ "updated": "2026-12-07T09:49:12Z",
+ "added": 1,
  "jobs": [
+{"id":"smartrecruiters:BoschGroup:744000165700990","title":"Technical Developer – SAP Master Data & Integration","company":"Bosch","location":"bangalore, India","city":"Bengaluru","remote":false,"senior":false,"years":null,"posted":"2026-12-07T09:29:21Z","url":"https://jobs.smartrecruiters.com/BoschGroup/744000165700990","snippet":"","source":"company","feed":"smartrecruiters:BoschGroup","first_seen":"2026-12-07T09:49:12Z"},
 {"id":"smartrecruiters:BoschGroup:744000164960269","title":"AI Data Engineer - BPM products (Celonis, Signavio, Soroco)","company":"Bosch","location":"bengaluru, India","city":"Bengaluru","remote":false,"senior":false,"years":null,"posted":"2026-12-03T06:52:32Z","url":"https://jobs.smartrecruiters.com/BoschGroup/744000164960269","snippet":"","source":"company","feed":"smartrecruiters:BoschGroup","first_seen":"2026-12-04T01:59:25Z"},
 {"id":"smartrecruiters:Experian:744000164776076","title":"Senior Big Data Engineer","company":"Experian","location":"Hyderabad, India","city":"Hyderabad","remote":false,"senior":true,"years":null,"posted":"2026-12-02T11:36:43Z","url":"https://jobs.smartrecruiters.com/Experian/744000164776076","snippet":"","source":"company","feed":"smartrecruiters:Experian","first_seen":"2026-12-02T22:43:37Z"},
 {"id":"lever:hevodata:ac91f4b5-76a8-45a3-bed2-41859dc64d17","title":"Customer Data engineer","company":"Hevo Data","location":"Bangalore, India","city":"Bengaluru","remote":false,"senior":false,"years":2,"posted":"2026-11-26T06:33:01Z","url":"https://jobs.lever.co/hevodata/ac91f4b5-76a8-45a3-bed2-41859dc64d17","snippet":"About the role This role is a strong fit for data engineers with 2 to 4 years of experience who want to take their technical depth into a customer-facing role. If you have spent the last few years building pipelines, working with cloud warehouses, and solving real data problems…","source":"company","feed":"lever:hevodata","first_seen":"2026-11-26T09:30:28Z"},
