@@ -1,5 +1,5 @@
 {
- "attempted": "2026-12-07T09:49:12Z",
+ "attempted": "2026-12-08T00:30:52Z",
  "cities": [
   "Hyderabad",
   "Bengaluru",
@@ -16,8 +16,8 @@
   "companies": 48,
   "adzuna": false
  },
- "updated": "2026-12-07T09:49:12Z",
- "added": 1,
+ "updated": "2026-12-08T00:30:52Z",
+ "added": 0,
  "jobs": [
 {"id":"smartrecruiters:BoschGroup:744000165700990","title":"Technical Developer – SAP Master Data & Integration","company":"Bosch","location":"bangalore, India","city":"Bengaluru","remote":false,"senior":false,"years":null,"posted":"2026-12-07T09:29:21Z","url":"https://jobs.smartrecruiters.com/BoschGroup/744000165700990","snippet":"","source":"company","feed":"smartrecruiters:BoschGroup","first_seen":"2026-12-07T09:49:12Z"},
 {"id":"smartrecruiters:BoschGroup:744000164960269","title":"AI Data Engineer - BPM products (Celonis, Signavio, Soroco)","company":"Bosch","location":"bengaluru, India","city":"Bengaluru","remote":false,"senior":false,"years":null,"posted":"2026-12-03T06:52:32Z","url":"https://jobs.smartrecruiters.com/BoschGroup/744000164960269","snippet":"","source":"company","feed":"smartrecruiters:BoschGroup","first_seen":"2026-12-04T01:59:25Z"},
