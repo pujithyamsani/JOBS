@@ -1,5 +1,5 @@
 {
- "attempted": "2026-12-10T04:09:14Z",
+ "attempted": "2026-12-10T20:52:56Z",
  "cities": [
   "Hyderabad",
   "Bengaluru",
@@ -16,10 +16,10 @@
   "companies": 48,
   "adzuna": false
  },
- "updated": "2026-12-10T04:09:14Z",
- "added": 1,
+ "updated": "2026-12-10T20:52:56Z",
+ "added": 0,
  "jobs": [
-{"id":"greenhouse:okta:8469682","title":"Principal Data Platform Engineer","company":"Okta","location":"Bengaluru","city":"Bengaluru","remote":false,"senior":true,"years":12,"posted":"2026-12-09T19:20:36Z","url":"https://www.okta.com/company/careers/opportunity/8469682?gh_jid=8469682","snippet":"Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex…","source":"company","feed":"greenhouse:okta","first_seen":"2026-12-10T04:09:14Z"},
+{"id":"greenhouse:okta:8469682","title":"Principal Data Platform Engineer","company":"Okta","location":"Bengaluru","city":"Bengaluru","remote":false,"senior":true,"years":null,"posted":"2026-12-09T19:20:36Z","url":"https://www.okta.com/company/careers/opportunity/8469682?gh_jid=8469682","snippet":"","source":"company","feed":"greenhouse:okta","first_seen":"2026-12-10T04:09:14Z"},
 {"id":"greenhouse:sigmoid:8977826002","title":"DataOps - Solution Architect","company":"Sigmoid","location":"Bengaluru, Karnataka, India","city":"Bengaluru","remote":false,"senior":true,"years":null,"posted":"2026-12-09T12:01:04Z","url":"https://job-boards.greenhouse.io/sigmoid/jobs/8977826002","snippet":"","source":"company","feed":"greenhouse:sigmoid","first_seen":"2026-12-09T12:45:42Z"},
 {"id":"greenhouse:inmobi:8410796","title":"Product Manager – Ads Data Platform","company":"InMobi","location":"Bengaluru","city":"Bengaluru","remote":false,"senior":true,"years":null,"posted":"2026-12-09T09:06:15Z","url":"https://job-boards.greenhouse.io/inmobi/jobs/8410796","snippet":"","source":"company","feed":"greenhouse:inmobi","first_seen":"2026-12-09T12:45:42Z"},
 {"id":"greenhouse:sigmoid:8936127002","title":"DataOps / MLOps Engineer II","company":"Sigmoid","location":"Bengaluru, Karnataka, India","city":"Bengaluru","remote":false,"senior":false,"years":null,"posted":"2026-12-08T09:26:47Z","url":"https://job-boards.greenhouse.io/sigmoid/jobs/8936127002","snippet":"","source":"company","feed":"greenhouse:sigmoid","first_seen":"2026-12-08T11:51:55Z"},
