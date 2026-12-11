@@ -1,5 +1,5 @@
 {
- "attempted": "2026-12-10T20:52:56Z",
+ "attempted": "2026-12-11T16:23:16Z",
  "cities": [
   "Hyderabad",
   "Bengaluru",
@@ -16,9 +16,10 @@
   "companies": 48,
   "adzuna": false
  },
- "updated": "2026-12-10T20:52:56Z",
- "added": 0,
+ "updated": "2026-12-11T16:23:16Z",
+ "added": 1,
  "jobs": [
+{"id":"greenhouse:okta:8472498","title":"Staff Data Platform Engineer","company":"Okta","location":"Bengaluru","city":"Bengaluru","remote":false,"senior":true,"years":8,"posted":"2026-12-11T08:38:52Z","url":"https://www.okta.com/company/careers/opportunity/8472498?gh_jid=8472498","snippet":"Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex…","source":"company","feed":"greenhouse:okta","first_seen":"2026-12-11T16:23:16Z"},
 {"id":"greenhouse:okta:8469682","title":"Principal Data Platform Engineer","company":"Okta","location":"Bengaluru","city":"Bengaluru","remote":false,"senior":true,"years":null,"posted":"2026-12-09T19:20:36Z","url":"https://www.okta.com/company/careers/opportunity/8469682?gh_jid=8469682","snippet":"","source":"company","feed":"greenhouse:okta","first_seen":"2026-12-10T04:09:14Z"},
 {"id":"greenhouse:sigmoid:8977826002","title":"DataOps - Solution Architect","company":"Sigmoid","location":"Bengaluru, Karnataka, India","city":"Bengaluru","remote":false,"senior":true,"years":null,"posted":"2026-12-09T12:01:04Z","url":"https://job-boards.greenhouse.io/sigmoid/jobs/8977826002","snippet":"","source":"company","feed":"greenhouse:sigmoid","first_seen":"2026-12-09T12:45:42Z"},
 {"id":"greenhouse:inmobi:8410796","title":"Product Manager – Ads Data Platform","company":"InMobi","location":"Bengaluru","city":"Bengaluru","remote":false,"senior":true,"years":null,"posted":"2026-12-09T09:06:15Z","url":"https://job-boards.greenhouse.io/inmobi/jobs/8410796","snippet":"","source":"company","feed":"greenhouse:inmobi","first_seen":"2026-12-09T12:45:42Z"},
@@ -40,7 +41,6 @@
 {"id":"lever:cred:913a6616-78c9-4ca3-8c92-67ddea8a80df","title":"fraud analytics engineer","company":"CRED","location":"bengaluru","city":"Bengaluru","remote":false,"senior":false,"years":null,"posted":"2026-11-05T08:36:05Z","url":"https://jobs.lever.co/cred/913a6616-78c9-4ca3-8c92-67ddea8a80df","snippet":"what is CRED? CRED is an exclusive community for India’s most trustworthy and creditworthy individuals, where the members are rewarded for good financial behavior. CRED was born out of a need to bring back the focus on a long lost virtue, one of trust, the idea being to create a…","source":"company","feed":"lever:cred","first_seen":"2026-11-23T21:21:53Z"},
 {"id":"greenhouse:zscaler:5267221007","title":"Sr. Software Development Engineer - Java/ Agentic AI/ Big Data","company":"Zscaler","location":"Bangalore, IND","city":"Bengaluru","remote":false,"senior":true,"years":null,"posted":"2026-11-04T03:42:58Z","url":"https://job-boards.greenhouse.io/zscaler/jobs/5267221007","snippet":"","source":"company","feed":"greenhouse:zscaler","first_seen":"2026-11-22T07:57:04Z"},
 {"id":"greenhouse:databricks:8926498002","title":"Staff Software Engineer- Databricks AI","company":"Databricks","location":"Bengaluru, India","city":"Bengaluru","remote":false,"senior":true,"years":null,"posted":"2026-11-02T05:02:35Z","url":"https://databricks.com/company/careers/open-positions/job?gh_jid=8926498002","snippet":"","source":"company","feed":"greenhouse:databricks","first_seen":"2026-11-22T07:57:04Z"},
-{"id":"greenhouse:databricks:8924868002","title":"Sr. Software Engineer- Databricks AI","company":"Databricks","location":"Bengaluru, India","city":"Bengaluru","remote":false,"senior":true,"years":null,"posted":"2026-11-02T05:01:00Z","url":"https://databricks.com/company/careers/open-positions/job?gh_jid=8924868002","snippet":"","source":"company","feed":"greenhouse:databricks","first_seen":"2026-11-22T07:57:04Z"},
 {"id":"greenhouse:coinbase:8325213","title":"Senior Software Engineer - Data Platform","company":"Coinbase","location":"Remote - India","city":"Other","remote":true,"senior":true,"years":null,"posted":"2026-10-27T17:24:09Z","url":"https://www.coinbase.com/careers/positions/8325213?gh_jid=8325213","snippet":"","source":"company","feed":"greenhouse:coinbase","first_seen":"2026-11-22T07:57:04Z"},
 {"id":"smartrecruiters:BoschGroup:744000155824479","title":"Senior Data Scientist – AI, Data Engineering & Intelligent Automation","company":"Bosch","location":"bangalore, India","city":"Bengaluru","remote":false,"senior":true,"years":null,"posted":"2026-10-15T18:05:27Z","url":"https://jobs.smartrecruiters.com/BoschGroup/744000155824479","snippet":"","source":"company","feed":"smartrecruiters:BoschGroup","first_seen":"2026-11-22T07:57:04Z"},
 {"id":"smartrecruiters:BoschGroup:744000155422299","title":"IN_RBIC_Data Engineer in manufacturing(Assistant Manager/Senior Engineer) _ChkP/MOE_IN","company":"Bosch","location":"Kurli, MH, India","city":"Other","remote":false,"senior":true,"years":null,"posted":"2026-10-14T06:51:42Z","url":"https://jobs.smartrecruiters.com/BoschGroup/744000155422299","snippet":"","source":"company","feed":"smartrecruiters:BoschGroup","first_seen":"2026-11-22T07:57:04Z"},
