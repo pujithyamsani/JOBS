@@ -1,5 +1,5 @@
 {
- "attempted": "2026-12-17T21:12:15Z",
+ "attempted": "2026-12-18T06:33:46Z",
  "cities": [
   "Hyderabad",
   "Bengaluru",
@@ -16,7 +16,7 @@
   "companies": 48,
   "adzuna": false
  },
- "updated": "2026-12-17T21:12:15Z",
+ "updated": "2026-12-18T06:33:46Z",
  "added": 0,
  "jobs": [
 {"id":"greenhouse:okta:8472498","title":"Staff Data Platform Engineer","company":"Okta","location":"Bengaluru","city":"Bengaluru","remote":false,"senior":true,"years":null,"posted":"2026-12-11T08:38:52Z","url":"https://www.okta.com/company/careers/job-listing/?gh_jid=8472498","snippet":"","source":"company","feed":"greenhouse:okta","first_seen":"2026-12-11T16:23:16Z"},
