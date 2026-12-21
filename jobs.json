@@ -1,5 +1,5 @@
 {
- "attempted": "2026-12-21T07:15:26Z",
+ "attempted": "2026-12-21T16:56:29Z",
  "cities": [
   "Hyderabad",
   "Bengaluru",
@@ -16,9 +16,10 @@
   "companies": 48,
   "adzuna": false
  },
- "updated": "2026-12-21T07:15:26Z",
- "added": 0,
+ "updated": "2026-12-21T16:56:29Z",
+ "added": 1,
  "jobs": [
+{"id":"smartrecruiters:BoschGroup:744000168172274","title":"Senior Data Engineer - AI","company":"Bosch","location":"bengaluru, India","city":"Bengaluru","remote":false,"senior":true,"years":null,"posted":"2026-12-21T07:48:09Z","url":"https://jobs.smartrecruiters.com/BoschGroup/744000168172274","snippet":"","source":"company","feed":"smartrecruiters:BoschGroup","first_seen":"2026-12-21T16:56:29Z"},
 {"id":"greenhouse:okta:8472498","title":"Staff Data Platform Engineer","company":"Okta","location":"Bengaluru","city":"Bengaluru","remote":false,"senior":true,"years":null,"posted":"2026-12-11T08:38:52Z","url":"https://www.okta.com/company/careers/job-listing/?gh_jid=8472498","snippet":"","source":"company","feed":"greenhouse:okta","first_seen":"2026-12-11T16:23:16Z"},
 {"id":"greenhouse:okta:8469682","title":"Principal Data Platform Engineer","company":"Okta","location":"Bengaluru","city":"Bengaluru","remote":false,"senior":true,"years":null,"posted":"2026-12-09T19:20:36Z","url":"https://www.okta.com/company/careers/job-listing/?gh_jid=8469682","snippet":"","source":"company","feed":"greenhouse:okta","first_seen":"2026-12-10T04:09:14Z"},
 {"id":"greenhouse:sigmoid:8977826002","title":"DataOps - Solution Architect","company":"Sigmoid","location":"Bengaluru, Karnataka, India","city":"Bengaluru","remote":false,"senior":true,"years":null,"posted":"2026-12-09T12:01:04Z","url":"https://job-boards.greenhouse.io/sigmoid/jobs/8977826002","snippet":"","source":"company","feed":"greenhouse:sigmoid","first_seen":"2026-12-09T12:45:42Z"},
