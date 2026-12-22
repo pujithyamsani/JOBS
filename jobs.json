@@ -1,5 +1,5 @@
 {
- "attempted": "2026-12-22T07:31:11Z",
+ "attempted": "2026-12-22T16:44:09Z",
  "cities": [
   "Hyderabad",
   "Bengaluru",
@@ -16,7 +16,7 @@
   "companies": 48,
   "adzuna": false
  },
- "updated": "2026-12-22T07:31:11Z",
+ "updated": "2026-12-22T16:44:09Z",
  "added": 0,
  "jobs": [
 {"id":"smartrecruiters:BoschGroup:744000168172274","title":"Senior Data Engineer - AI","company":"Bosch","location":"bengaluru, India","city":"Bengaluru","remote":false,"senior":true,"years":null,"posted":"2026-12-21T07:48:09Z","url":"https://jobs.smartrecruiters.com/BoschGroup/744000168172274","snippet":"","source":"company","feed":"smartrecruiters:BoschGroup","first_seen":"2026-12-21T16:56:29Z"},
